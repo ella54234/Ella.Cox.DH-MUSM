@@ -1,14 +1,14 @@
 # frozen_string_literal: true
-
+ 
 source 'https://rubygems.org'
-
+ 
 # needed for Jekyll
 gem 'jekyll'
 gem 'webrick'
 gem 'logger'
 gem 'base64'
 gem 'ostruct'
-
+ 
 # needed for Rake tasks
 gem 'rake'
 gem 'csv'
@@ -17,6 +17,4 @@ gem 'mini_magick'
 unless Gem.win_platform?
   gem 'image_optim'
   gem 'image_optim_pack'
-ruby
-gem 'csv'
 end
