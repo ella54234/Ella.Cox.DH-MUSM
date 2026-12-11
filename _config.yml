@@ -3,7 +3,7 @@
 # Jekyll Digital Collection Generator
 # https://github.com/CollectionBuilder/collectionbuilder-csv
 ##########
-- name: Setup Ruby, JRuby and TruffleRuby
+name: Setup Ruby, JRuby and TruffleRuby
   uses: ruby/setup-ruby@v1.348.0
 ##########
 # URL VARIABLES
